@@ -32,12 +32,6 @@ while (alive) {
   <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js,kotlin,html,css,mysql,unity" alt="My tech stack"/>
 </p>
 
-### what i'm up to
-
-- 🧱 learning how real backends are designed and scaled
-- 🧠 solving problems on Codeforces (and overthinking the easy ones)
-- 🎮 making small things in Unity when I need a break from servers
-
 ### streak
 
 <p>
