@@ -36,6 +36,5 @@ while (alive) {
     <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=RealAhmedKhairi&hide_border=true&border_radius=10&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=6E7681" />
   </picture>
 </div>
----
 
 <p align="center"><sub>thanks for stopping by. go drink some water 💧</sub></p>
