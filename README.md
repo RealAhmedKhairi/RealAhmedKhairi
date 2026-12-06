@@ -27,13 +27,15 @@ while (alive) {
   <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js,html,css,mysql,unity" alt="My tech stack"/>
 </p>
 
-### streak
+<h3 align="center">streak</h3>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=RealAhmedKhairi&hide_border=true&border_radius=10&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=6E7681&date_format=M%20j%5B%2C%20Y%5D" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=RealAhmedKhairi&hide_border=true&border_radius=10&background=FFFFFF&stroke=D0D7DE&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=656D76&dates=8C959F&date_format=M%20j%5B%2C%20Y%5D" />
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=RealAhmedKhairi&hide_border=true&border_radius=10&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=6E7681" />
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=RealAhmedKhairi&hide_border=true&border_radius=10&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=6E7681&date_format=M%20j%5B%2C%20Y%5D" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=RealAhmedKhairi&hide_border=true&border_radius=10&background=FFFFFF&stroke=D0D7DE&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=656D76&dates=8C959F&date_format=M%20j%5B%2C%20Y%5D" />
+    <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=RealAhmedKhairi&hide_border=true&border_radius=10&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=6E7681" />
+  </picture>
+</div>
 ---
 
 <p align="center"><sub>thanks for stopping by. go drink some water 💧</sub></p>
