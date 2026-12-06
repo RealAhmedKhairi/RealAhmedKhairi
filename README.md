@@ -10,13 +10,8 @@
 
 ### about me
 
-I like what happens behind the button: servers, databases, and how
-big systems hold together without catching fire. Right now I'm mostly
-learning backend development and system architecture, one broken build at a time.
-
-I also like helping people get into tech. If I figured something out
-the hard way, I'd rather you didn't have to.
-
+I like low level programming, I love building things from scratch and I am looking forward to learning more,
+and solving more problems in the real world.
 ```c
 while (alive) {
     learn();
