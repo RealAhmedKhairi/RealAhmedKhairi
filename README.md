@@ -1,5 +1,4 @@
 <h1 align="center">hey, i'm ahmed 👋</h1>
-<p align="center"><i>cs student · backend tinkerer · professional bug creator</i></p>
 
 <p align="center">
   <a href="https://linkedin.com/in/ahmedkhairi1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
