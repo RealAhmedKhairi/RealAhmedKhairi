@@ -24,7 +24,7 @@ while (alive) {
 ### what i'm working with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js,kotlin,html,css,mysql,unity" alt="My tech stack"/>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js,html,css,mysql,unity" alt="My tech stack"/>
 </p>
 
 ### streak
