@@ -40,5 +40,3 @@ while (alive) {
 <p align="center">
   <img src="koi/koi.gif" width="256" alt="My koi" />
 </p>
-
-<p align="center"><sub>thanks for stopping by. go drink some water 💧</sub></p>
